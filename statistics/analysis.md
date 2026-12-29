@@ -2,7 +2,7 @@
 
 The visualizations below were produced from zone-level indicators in the [`Tigray_Zone_Statistics.xlsx`](Tigray_Zone_Statistics.xlsx) spreadsheet which included indicators from six zones namely (Western, Northwestern, Central, Eastern, Southeastern and Southern). The information used to yield the visualizations comes from published datasets from HDX and other humanitarian data sources used in producing the project's QGIS zone-based heat maps. The spreadsheets contain live Excel formulas, which allows each result to be traced back to its data source.
 
-**Methods used:** descriptive statistics (Analysis ToolPak), a composite severity index (`AVERAGE`), zone rankings (`RANK.EQ`), Pearson correlation (`CORREL`), and population-weighted averages (`SUMPRODUCT`).
+**Methods used:** descriptive statistics (Analysis ToolPak), and population-weighted averages (`SUMPRODUCT`).
 
 **About the context notes:** Each chart also includes the **Context from documented reporting** section taken from reports in the project's [Reference Library](../references/Reference-Library.md). The given references in these reports are the documented support evidence, as described in this section, in order to illustrate to the reader how conditions came to be and the extent to which these conditions impacted the civilian population not involved in the armed conflict.
 
