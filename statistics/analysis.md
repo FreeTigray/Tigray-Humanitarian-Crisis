@@ -25,7 +25,7 @@ _This chart shows the share of people in IPC Phase 3+ (Crisis or worse condition
 - **Data calculation:** 
 - _IPC reports results by cluster: Central, Eastern and Northwestern each have two clusters._
 - _Entered each cluster's population analyzed and its Phase 3, 4 and 5 counts from IPC's table (page 2)._
-- _I also calculated Phase 3+ as Phase 3 + 4 + 5, and Phase 4+ as Phase 4 + 5._
+- _Phase 3+ was calculated as Phase 3 + 4 + 5, and Phase 4+ as Phase 4 + 5._
 - _Combined clusters into zones using population-weighted averages ('SUMPRODUCT'), for larger clusters to count more._
 - _Checks: cluster populations add up to IPC's Tigray total figures **(5,765,914)**, and my results match published zone shares._
 
