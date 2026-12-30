@@ -14,7 +14,7 @@ The visualizations below were produced from zone-level indicators in the [`Tigra
 
 _This chart shows the share of people in IPC Phase 3+ (Crisis or worse conditions) and Phase 4+ (Emergency or worse) in each zone, May-June 2021. The data in this chart cover 5 zones, Western Tigray and Mekelle (capital) were not analyzed._
 
-- **Key takeaway:** 
+- **Key takeaway:**
   - _The **Northwestern** zone displayed the highest share in Phase 3+ **(83.4%)**, and over half its people **(53.0%)** were in Phase 4+_
   - _Central followed with **75.0%** in Phase 3+ and **45.0%** in Phase 4+_
   - _Southern had the lowest share of all, though nearly half the civilians in that zone were still in Crisis or worse (45.0%)_
@@ -22,7 +22,7 @@ _This chart shows the share of people in IPC Phase 3+ (Crisis or worse condition
   - _Within the **entirety of Tigray 70.4%** of the 5.77 million people analyzed **(4,061,486)** were reported to be in Phase 3+._
   - Nearly **10%** of the people in the Northwestern zone (9.6%) and central (10.0%) were categorized to be in **Phase 5 (Catastrophe).** Tigray-wide that accounts for **352,896** people.
 
-- **Data calculation:** 
+- **Data calculation:**
   - _IPC reports results by cluster: Central, Eastern and Northwestern each have two clusters._
   - _Entered each cluster's population analyzed and its Phase 3, 4 and 5 counts from IPC's table (page 2)._
   - _Phase 3+ was calculated as Phase 3 + 4 + 5, and Phase 4+ as Phase 4 + 5._
@@ -42,7 +42,7 @@ _It encompasses **266** hospitals and health centres Health posts are excluded i
 
 - **Key takeaway:**
   - _Only **36 of 266 (13.5%)** hospitals and health centres were fully functional. Counting partly functional centres too, it was **96 of 266 (36.1%)**._
-  -  n- _Mekelle was the only exception being that it is the capital city with **12 of 16 (75%)** fully functional. As well as being the city with the main referral hospital **(Ayder Comprehensive Specialized Hospital).**_
+  - n- _Mekelle was the only exception being that it is the capital city with **12 of 16 (75%)** fully functional. As well as being the city with the main referral hospital **(Ayder Comprehensive Specialized Hospital).**_
   - _Outside Mekelle, no zone had more than **16.2%** fully functional (Southern). Southeastern and Western had only **4%**_
   - _Not functional was the largest group in **Northwestern (24 of 46)** and **Central (31 of 71),** the same zones with severe food insecurity._
   - _**Western: 22 of 25** facilities **(88%)** had **no communication**, so their status was unknown. Which shows how little information came out of Western Tigray, not that facilities confirmed operational or crippled._
@@ -58,7 +58,8 @@ _It encompasses **266** hospitals and health centres Health posts are excluded i
 ---
 
 ## Statistical Notes
-- **Sources:** IPC Acute Food Insecurity Analysis (May–Sept 2021) and Gebregziabher et al., BMJ Global Health (2022). Both are linked in the workbook's *Sources* sheet.
+
+- **Sources:** IPC Acute Food Insecurity Analysis (May–Sept 2021) and Gebregziabher et al., BMJ Global Health (2022). Both are linked in the workbook's _Sources_ sheet.
 - **Correction (December 2026):** the earlier zone indicators (food need, medical need, access, health facilities, markets) couldn't be traced to a published source and used zone names that did not match the official boundaries used in this project (it included a 'Southwest' zone and omitted Mekelle). They were removed, along with the severity index and correlations built on them.
 - **Reporting is context, not data:** the articles cited above come from the Reference Library and are used as documented evidence of causes and effects. The workbook's figures come from the HDX datasets and other humanitarian sources behind the QGIS maps, described in the IPC analysis and BMJ Global Health study listed above.
 - **Small sample:** with only six zones, these results describe patterns in this data. They are not tests of statistical significance, and correlation does not show cause. See the project's [assessment analysis](../reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md) for wider data limitations.
