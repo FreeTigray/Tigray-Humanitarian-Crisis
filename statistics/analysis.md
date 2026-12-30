@@ -22,8 +22,8 @@ _[This chart shows the share of people in IPC Phase 3+ (Crisis or worse conditio
 - _[Within the **entirety of Tigray 70.4%** of the 5.77 million people analyzed **(4,061,486)** were reported to be in Phase. 3+.]_
 - Nearly **10%** of the people in the Northwestern zone (9.6%) and central (10.0%) were categorized to be in **Phase 5 (Catastrophe).** Tigray-wide that accounts for **352,896** people.
 
-- **Data calculation:** _
-- [IPC reports results by cluster: Central, Eastern and Northwestern each have two clusters.]_
+- **Data calculation:** 
+- _[IPC reports results by cluster: Central, Eastern and Northwestern each have two clusters.]_
 - _[Entered each cluster's population analyzed and its Phase 3, 4 and 5 counts from IPC's table (page 2).]_
 - _[I also calculated Phase 3+ as Phase 3 + 4 + 5, and Phase 4+ as Phase 4 + 5.]_
 - _[Combined clusters into zones using population-weighted averages ('SUMPRODUCT'), for larger clusters to count more.]_
