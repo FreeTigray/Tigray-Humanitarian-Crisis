@@ -1,58 +1,64 @@
 # Statistics and Graph Analysis
 
-The visualizations below were produced from zone-level indicators in the [`Tigray_Zone_Statistics.xlsx`](Tigray_Zone_Statistics.xlsx) spreadsheet which included indicators from six zones namely (Western, Northwestern, Central, Eastern, Southeastern and Southern). The information used to yield the visualizations comes from published datasets from HDX and other humanitarian data sources used in producing the project's QGIS zone-based heat maps. The spreadsheets contain live Excel formulas, which allows each result to be traced back to its data source.
+The visualizations below were produced from zone-level indicators in the [`Tigray_Zone_Indicators_Sourced.xlsx`](Tigray_Zone_Indicators_Sourced.xlsx) spreadsheet which included indicators from seven zones namely (Western, Northwestern, Central, Eastern, Southeastern, Southern and Mekelle). The information used to yield the visualizations comes from published sources: the IPC acute food insecurity analysis (May-June 2021) and a BMJ Global Health study of hospital and health centre functionality (June 2021). The spreadsheets contain live Excel formulas, which allows each result to be traced back to its data source.
 
-**Methods used:** descriptive statistics (Analysis ToolPak), and population-weighted averages (`SUMPRODUCT`).
+**Methods used:** Descriptive statistics (Analysis ToolPak), and population-weighted averages (`SUMPRODUCT`) combining IPC's cluster results into zone values. Correlations were not calculated: with five to seven zones and indicators from different years, they would not be reliable. A composite index was also not calculated.
 
 **About the context notes:** Each chart also includes the **Context from documented reporting** section taken from reports in the project's [Reference Library](../references/Reference-Library.md). The given references in these reports are the documented support evidence, as described in this section, in order to illustrate to the reader how conditions came to be and the extent to which these conditions impacted the civilian population not involved in the armed conflict.
 
 ---
 
-## Composite Severity Index by Zone
+## Food Insecurity by Zone
 
-![Composite Severity Index by Zone](charts/Composite_Severity_Index_by_Zone.png)
+![Food Insecurity by Zone](charts/Food_Insecurity_IPC_by_Zone.png)
 
-_This chart ranks the six zones by a single 0–100 score that combines five humanitarian indicators._
+_[This chart shows the share of people in IPC Phase 3+ (Crisis or worse conditions) and Phase 4+ (Emergency or worse) in each zone, May-June 2021. The data in this chart cover 5 zones, Western Tigray and Mekelle (capital) were not analyzed.]_
 
-- **Key takeaway:** The highest level of crisis in terms of vulnerability is observed in the Western region at 77.2 points, then the Northwestern region with 71.2 points. Next, we have the Eastern region (61.8), Central region (59.0) and Southeastern region (55.4), and finally the Southern region is the least vulnerable with a score of 45.0 points. This is a 32 point gap between the highest and lowest levels of crisis.
-- **Data calculation:** Each region gets its score through the weighted average of five measures where higher values imply more vulnerability in terms of: Level of Food Need, Level of Medical Need, Access Constraints, the percentage of health facilities that are not operational, the percentage of markets that are not working (100 - % health facilities operational) and (100 - % markets functional). The ranking for regions was performed by using the `RANK.EQ` formula in Microsoft Excel.
-- **Why it matters:** This is a combination of five different metrics that allow comparison between them and highlight areas of concern that require humanitarian attention.
-- **Context from reported data:** Five separate data inputs provide an accurate representation of conditions that emerge collectively according to humanitarian reports during the conflict. The [GEOGLAM Crop Monitor](https://www.cropmonitor.org/conflict-reports) mentions that people had problems accessing land for sowing and harvesting, stealing of seeds and farm equipment, and killing of livestock. In 2021, [UNICEF](https://www.unicef.org/press-releases/least-33000-children-parts-tigray-ethiopia-imminent-risk-death-conflict-increases) raised concerns that at least 33,000 children were suffering from hunger and facing the possibility of death. The [Al Jazeera](https://www.aljazeera.com/features/2026/1/23/hunger-death-devastation-no-respite-in-tigray-a-year-after-us-aid-cuts) report from 2026 stated that [WFP](https://www.wfp.org/) estimated at least 80% of the Tigray population requires emergency assistance.
+- **Key takeaway:** 
+- _[The **Northwestern** zone displayed the highest share in Phase 3+ **(83.4%)**, and over half its peopple **(53.0%)** were in Phase 4+]_
+- _[Central followed with **75.0%** in Phase 3+ and **45.0%** in Phase 4+]_
+- _[Southern had the lowest share of all, though nearly half the civilians in that zone were still in Crisis or worse (45.0%)]_
+- _[The range across the 5 zones analyzed was 45.0% to 83.4% a **38-point disparity**. The median was **67.1%**]_
+- _[Within the **entirety of Tigray 70.4%** of the 5.77 million people analyzed **(4,061,486)** were reported to be in Phase. 3+.]_
+- Nearly **10%** of the people in the Northwestern zone (9.6%) and central (10.0%) were categorized to be in **Phase 5 (Catastrophe).** Tigray-wide that accounts for **352,896** people.
+
+- **Data calculation:** _
+- [IPC reports results by cluster: Central, Eastern and Northwestern each have two clusters.]_
+- _[Entered each cluster's population analyzed and its Phase 3, 4 and 5 counts from IPC's table (page 2).]_
+- _[I also calculated Phase 3+ as Phase 3 + 4 + 5, and Phase 4+ as Phase 4 + 5.]_
+- _[Combined clusters into zones using population-weighted averages ('SUMPRODUCT'), for larger clusters to count more.]_
+- _[Checks: cluster populations add up to IPC's Tigray total figures **(5,765,914)**, and my results match published zone shares.]_
+
+- **Context from reported data:** The [GEOGLAM Crop Monitor](https://www.cropmonitor.org/conflict-reports) mentions that people had problems accessing land for sowing and harvesting, stealing of seeds and farm equipment, and killing of livestock. In 2021, [UNICEF](https://www.unicef.org/press-releases/least-33000-children-parts-tigray-ethiopia-imminent-risk-death-conflict-increases) raised concerns that at least 33,000 children were suffering from hunger and facing the possibility of death. The [Al Jazeera](https://www.aljazeera.com/features/2026/1/23/hunger-death-devastation-no-respite-in-tigray-a-year-after-us-aid-cuts) report from 2026 stated that [WFP](https://www.wfp.org/) estimated at least 80% of the Tigray population requires emergency assistance. [Humanitarian Outcomes (2021)](https://humanitarianoutcomes.org/sites/default/files/score/score_tigray_report_2021_v2.pdf) estimated that at the most only 39% of those in need were able to access any aid. Respondents most often pointed to government restrictions (again), and insecurity, as obstacles. [GEOGLAM Crop Monitor](https://www.cropmonitor.org/conflict-reports) reports that market infrastructure was either damaged or destroyed in 85 out of the 200 Tigray markets; 83% of households faced challenges getting to the market in January 2022, with aid only being received by air starting in December 2021.
 
 ---
 
-## Operational Health Facilities vs Medical Need
+## Health Facility Status by Zone
 
-![Health Facilities vs Medical Need](charts/Fewer_Working_Health_Facilities_Higher_Medical_Need.png)
+![Health Facility Status by Zone](charts/Health_Facility_Status_by_Zone.png)
 
-_This chart compares the share of health facilities still operating with the level of medical need in each zone._
+_[Visualizes the status of hospitals and health centres found in each zone in June 2021 **(fully functional, partially functional, not functional, no communication)**.]_
+_[It encompasses **266** hospitals and health centres Health posts are excluded in this data.]_
 
-- **Takeaway:** when fewer health facilities are working, the Medical Need Index becomes greater (r = −0.98, R² = 0.97). Western has only 29% of its facilities working with a Medical Need score of 75; Southern has 55% facilities working with a Medical Need score of 45.
-- **Calculation:** correlation (CORREL) was calculated using the percentage of operational health facilities with the Medical Need Index and linear trendline was built.
-- **Relevance:** this is the strongest correlation that is present in the whole dataset. This correlation demonstrates direct link between the level of damage to the health care systems and unmet medical need. This correlation validates that the disruption in healthcare system should be included among the key components in crisis.
-  **Context from reporting:** a [study published in Frontiers in Public Health (2024)](https://doi.org/10.3389/fpubh.2024.1271028) found that of all health posts, health centers, and hospitals in the areas it reached, 81% were fully or partially destroyed or looted (not Western Tigray), which had implications for chronic condition treatments and caused spikes in infectious diseases, as well as cases of severe acute malnutrition and maternal and child deaths. [Humanitarian Outcomes (2021)](https://humanitarianoutcomes.org/sites/default/files/score/score_tigray_report_2021_v2.pdf) found many of the country's health facilities were destroyed or vandalized. [Doctors Without Borders (MSF)](https://www.doctorswithoutborders.org/latest/tigray-crisis-we-are-suffering-lack-medical-care) reported the displaced not having access to health care for extended periods. Following the resumption of violence, the [WHO issued a warning](https://www.aljazeera.com/news/2026/11/2/violence-in-northern-ethiopia-pushing-health-system-towards-collapse-who) that the system was teetering on the edge due to a shortage of health workers, supplies, and medicines.
+- **Key takeaway:**
+- _[Only **36 of 266 (13.5%)** hospitals and health centres weere fully functional. Counting partly functional centres too, it was **96 of 266 (36.1%)**. ]_
+- _[Mekelle was the only exception being that it is the capital city with **12 of 16 (75%)** fully funcitonal. As well as being the city with the main referral hospital **(Ayder Comprehensive Specialized Hospital).**]_
+- _[Outside Mekelle, no zone had more than **16.2%** fully funcitonal (Southern). Southeastern and Western had only **4%**]_
+- _[Not functional was the largest group in **Northwestern (24 of 46)** and **Central (31 of 71),** the same zones with severe food insecurity.]_
+- _[**Western: 22 of 25** facilities **(88%)** had **no communication**, so their status was unknown. Which shows how little information came out of Western Tigray, not that facilities confirmed operational or crippled.]_
+- _[Not including Western Tigray's unknowns, the median zone had **40%** of facilites fully or partially functional.]_
 
----
+- **Data calculation:**
+- _[The counts are direclty derived from Table 3 of Gebregziabher et al., BMJ Global Health (2022).]_
+- _[The percentages are each status count divided by the zone's total facilites]_
+- _[Checks: the zone counts add up to 266, and fully operational facilities to 36 (13.5%), matching the paper's figures.]_
 
-## Correlation Between Humanitarian Indicators
-
-![Correlation Summary](charts/Correlation_Between_Humanitarian_Indicators.png)
-
-_This chart summarizes four relationships between indicators (Pearson r; −1 = perfectly opposite, +1 = perfectly aligned)._
-
-- **Key Takeaway:** all four correlations are strong (|r| ≥ 0.90). Functional health facilities and active markets tend to move inversely to need. Constraints on access tend to move with food insecurity (0.95).
-
-- **Calculation methodology:** The CORREL function was used in order to calculate the correlations for each pair over the six zones. Strengths correspond to the standard guideline: below 0.3 - weak, 0.3-0.7 - moderate, above 0.7 - strong correlation.
-- **Implications:** There is a clear pattern in the indicators where access to services and needs are inversely correlated; where there is access constraint there is an increase in need as well as services failing.
-
-**From documented reporting:** [Humanitarian Outcomes (2021)](https://humanitarianoutcomes.org/sites/default/files/score/score_tigray_report_2021_v2.pdf) estimated that at the most only 39% of those in need were able to access any aid. Respondents most often pointed to government restrictions (again), and insecurity, as obstacles. [GEOGLAM Crop Monitor](https://www.cropmonitor.org/conflict-reports) reports that market infrastructure was either damaged or destroyed in 85 out of the 200 Tigray markets; 83% of households faced challenges getting to the market in January 2022, with aid only being received by air starting in December 2021. Restricted access, damaged markets and deteriorated services, the same links of correlation.
+- **Context from reporting:** a [study published in Frontiers in Public Health (2024)](https://doi.org/10.3389/fpubh.2024.1271028) found that of all health posts, health centers, and hospitals in the areas it reached, 81% were fully or partially destroyed or looted (not Western Tigray), which had implications for chronic condition treatments and caused spikes in infectious diseases, as well as cases of severe acute malnutrition and maternal and child deaths. [Humanitarian Outcomes (2021)](https://humanitarianoutcomes.org/sites/default/files/score/score_tigray_report_2021_v2.pdf) found many of the country's health facilities were destroyed or vandalized. [Doctors Without Borders (MSF)](https://www.doctorswithoutborders.org/latest/tigray-crisis-we-are-suffering-lack-medical-care) reported the displaced not having access to health care for extended periods. Following the resumption of violence, the [WHO issued a warning](https://www.aljazeera.com/news/2026/11/2/violence-in-northern-ethiopia-pushing-health-system-towards-collapse-who) that the system was teetering on the edge due to a shortage of health workers, supplies, and medicines.
 
 ---
 
 ## Statistical Notes
-
-- **Population-weighted averages** differ from simple averages by less than 1 point on every indicator, so need is spread fairly evenly across larger and smaller zones.
-- **Displacement charts removed (December 2026):** earlier versions included charts built on an IDP column that mixed people displaced _from_ Western Tigray with people sheltering in the other zones. Those charts and the three correlations that used them were removed.
+- **Sources:** IPC Acute Food Insecurity Analysis (May–Sept 2021) and Gebregziabher et al., BMJ Global Health (2022). Both are linked in the workbook's *Sources* sheet.
+- **Correction (December 2026):** the earlier zone indicators (food need, medical need, access, health facilities, markets) couldn't be traced to a published source and included a "Southwest" zone, which doesn't exist in Tigray. They were removed, along with the severity index and correlations built on them.
 - **Reporting is context, not data:** the articles cited above come from the Reference Library and are used as documented evidence of causes and effects. The workbook's figures come from the HDX datasets and other humanitarian sources behind the QGIS maps, described in [Data Sources](../Data/Data%20Sources.md)
 - **Small sample:** with only six zones, these results describe patterns in this data. They are not tests of statistical significance, and correlation does not show cause. See the project's [assessment analysis](../reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md) for wider data limitations.
-- **Equal weights:** the severity index weights its five inputs equally. Different weights would produce different scores.
