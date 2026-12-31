@@ -22,7 +22,7 @@ It must be mentioned that the project did not attempt to depict all possible loc
 
 - **Displacement is concentrated in two zones.** Northwestern and Central Tigray host about two-thirds of the region's 760,406 displaced people (IOM data from 2024, reported by [OCHA, April 2025](https://reliefweb.int/report/ethiopia/unsafe-and-overcrowded-shelter-crisis-facing-displaced-families-tigray-april-2025)). Many were expelled from Western Tigray, as documented by Human Rights Watch and Amnesty International.
 
-_Indicators come from different sources and dates; no composite index or correlations were calculated. 
+_Indicators come from different sources and dates; no composite index or correlations were calculated.
 See the [full statistical analysis](statistics/analysis.md)._
 
 ---
@@ -128,7 +128,7 @@ Python was used for data cleaning, preprocessing, and exploratory analysis, whic
 
 - Standardizing administrative names across datasets
 - Filtering and structuring indicators for geographic compatibility
-- 
+-
 
 ### QGIS
 
@@ -147,7 +147,7 @@ Python was used for data cleaning, preprocessing, and exploratory analysis, whic
 
 - The zone-level data and calculated values were rebuilt as five interactive dashboards and a story in Tableau Desktop Public Edition
 - Ethiopia admin-level-2 boundaries were related to the data on zone name to map each indicator by zone
-- A parameter and calculated field let viewers switch the map. A dropdown filter switches the map between sourced indicators; a calculated field flips the facility indicator so darker always means more severe. 
+- A parameter and calculated field let viewers switch the map. A dropdown filter switches the map between sourced indicators; a calculated field flips the facility indicator so darker always means more severe.
 - Files and details: [`statistics/tableau/`](statistics/tableau/README.md)
 
 ---
