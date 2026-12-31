@@ -157,14 +157,6 @@ _This map highlights the relative food insecurity severity across administrative
 
 ---
 
-### Medical Access Constraints Across Tigray Zones
-
-![Medical Needs](maps/exported_maps/Tigray_Medical_Needs.png)
-
-_This map visualizes relative differences in constraints on access to medical services across Tigray zones, reflecting disparities in healthcare availability and accessibility._
-
----
-
 ### Internal Displacement Across Tigray Zones
 
 ![IDP Distribution](maps/exported_maps/Tigray_IDP_Distribution.png)
@@ -181,23 +173,9 @@ _This map illustrates differences in the reported operational health facilities 
 
 ---
 
-### Functional Market Access Across Tigray Zones
-
-![Functional Markets](maps/exported_maps/Tigray_Functional_Markets.png)
-
-_This map shows reported levels of market functionality across Tigray zones, indicating geographic variation in access to markets rather than real-time economic activity._
-
----
-
 ## Statistical Analysis
 
 Key results from the zone-level statistical analysis. The full write-up, with all charts, calculations and supporting reporting, is in [`statistics/analysis.md`](statistics/analysis.md).\
-
-### Composite Severity Index by Zone
-
-![Composite Severity Index by Zone](statistics/charts/Composite_Severity_Index_by_Zone.png)
-
-_Western (77.2) and Northwestern (71.2) scored the highest on a 0–100 scale that took into account food need, medical need, access constraints, health facilities and market functionality._
 
 ---
 
