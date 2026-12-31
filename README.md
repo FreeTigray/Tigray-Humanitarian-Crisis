@@ -180,7 +180,7 @@ _This map illustrates differences in the reported operational health facilities 
 
 ## Statistical Analysis
 
-[`statistics/Tigray_Zone_Indicator.png`](Tigray_Zone_Indicator.png)
+[`statistics/tableau/Tigray_Zone_Indicator.png`](Tigray_Zone_Indicator.png)
 
 --
 
