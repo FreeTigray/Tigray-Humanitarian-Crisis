@@ -179,16 +179,6 @@ Key results from the zone-level statistical analysis. The full write-up, with al
 
 ---
 
-### Fewer Working Health Facilities, Higher Medical Need
-
-![Fewer Working Health Facilities, Higher Medical Need](statistics/charts/Fewer_Working_Health_Facilities_Higher_Medical_Need.png)
-
-_In the dataset, the strongest relationship was between the availability of health facilities and the level of medical need (r = −0.98)._
-
-➡️ **[See all charts and the full analysis](statistics/analysis.md)**
-
----
-
 ### Tableau
 
 #### Mortality: Reported and Estimated Deaths
