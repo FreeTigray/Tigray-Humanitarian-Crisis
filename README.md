@@ -6,7 +6,7 @@
 
 ## Project Overview
 
-The repository presents a geographical analysis of humanitarian challenges in the region of Tigray where geospatial mapping of data as well as preparation and exploratory analysis is applied. The main goal of the project is to study spatial distribution of food insecurity, internally displaced people, obstacles of access to health services and functionality of health services. At the same time, it takes into account insufficient data regarding the humanitarian crisis.
+The repository presents a geographical analysis of humanitarian challenges in the region of Tigray where geospatial mapping of data as well as preparation and exploratory analysis is applied. The main goal of the project is to study spatial distribution of food insecurity, internally displaced people, functionality of health facilities, mortality and sexual violence. At the same time, it takes into account insufficient data regarding the humanitarian crisis.
 
 The goal is addressed by multiple geographical layers for comparative analysis both in visual terms and as to spatial dynamics to determine spatial overlap and contrast.
 
@@ -16,9 +16,14 @@ It must be mentioned that the project did not attempt to depict all possible loc
 
 ## Key Findings
 
+- Only **36 of the 255** hosptials and health centres **(13.5%)** in Tigray were fully functional in June 2021.
+
+- Western Tigray, **22 of 25** facilities had no communications, so their status was unknown.
+
 - **Displacement is concentrated in two zones.** Northwestern and Central Tigray host about two-thirds of the region's 760,406 displaced people (IOM data from 2024, reported by [OCHA, April 2025](https://reliefweb.int/report/ethiopia/unsafe-and-overcrowded-shelter-crisis-facing-displaced-families-tigray-april-2025)). Many were expelled from Western Tigray, as documented by Human Rights Watch and Amnesty International.
 
-_Based on six zones; these are descriptive patterns, not causal claims. See the [full statistical analysis](statistics/analysis.md)._
+_Indicators come from different sources and dates; no composite index or correlations were calculated. 
+See the [full statistical analysis](statistics/analysis.md)._
 
 ---
 
@@ -82,12 +87,12 @@ The library can be browsed two ways:
 
 ### Statistical Analysis
 
-This is a zone-level statistical analysis that was developed in Excel using the same data sources as the QGIS maps. It includes a wide range of analyses, from descriptive statistics to a composite severity index and correlations between indicators of the humanitarian crisis. Each figure includes an explanation of how the figure was developed, its relevance and meaning, and reference support from the Reference Library.
+This is a zone-level statistical analysis that was developed in Excel using the same data sources as the QGIS maps. It includes a wide range of analyses, from descriptive statistics of IPC food insecurity (population-weighted from clusters) and BMJ Global Health facility status and indicators of the humanitarian crisis. Each figure includes an explanation of how the figure was developed, its relevance and meaning, and reference support from the Reference Library.
 
 - ### [Statistics and Graph Analysis](./statistics/analysis.md)
 
 - ### [Tableau Dashboards and Story](./statistics/tableau/README.md)
-  Seven interactive dashboards and a guided story built from the same zone-level data, including a zone map with a dropdown to switch between indicators.
+  five interactive dashboards plus a sources page (Mortality, Sexual Violence, Zone Indicators, Displacement, Interactive Map) and a guided story built from the same zone-level data, including a zone map with a dropdown to switch between indicators.
   ***
 
 ---
@@ -109,6 +114,11 @@ These events underline the profound humanitarian implications resulting from lim
 ### Data Sources
 
 - Humanitarian datasets sourced from the Humanitarian Data Exchange (HDX)
+- IPC (2021)
+- BMJ Global Health (2022)
+- IOM DTM via HDX (2024)
+- UCDP GED
+- HDX boundaries
 - Administrative boundaries at zone level
 - Reported data metrics related to food insecurity, displacement, and health facility operations
 
@@ -118,8 +128,7 @@ Python was used for data cleaning, preprocessing, and exploratory analysis, whic
 
 - Standardizing administrative names across datasets
 - Filtering and structuring indicators for geographic compatibility
-- Creating derived metrics (displacement relative to population)
-- Validating distributions and severity rankings prior to mapping
+- 
 
 ### QGIS
 
@@ -131,25 +140,25 @@ Python was used for data cleaning, preprocessing, and exploratory analysis, whic
 ### Excel
 
 - The same data at the zone level was entered into an Excel spreadsheet using live formulae, making it possible to trace back each result to the data upon which it was based.
-- Use of the Analysis ToolPak to calculate descriptive statistics (mean = `AVERAGE`, rank = `RANK.EQ`). Pearson correlations between the indicators (`CORREL`) and population weighted averages (`SUMPRODUCT`).
-- This spreadsheet is located here: [`Tigray_Zone_Statistics.xlsx`](statistics/Tigray_Zone_Statistics.xlsx)
+- Use of the Analysis ToolPak to calculate descriptive statistics (mean = `AVERAGE`). Population weighted averages (`SUMPRODUCT`) and `SUMIF` (the people counts).
+- This spreadsheet is located here: [`Tigray_Zone_Statistics.xlsx`](statistics/Tigray_Zone_Indicators_Sourced.xlsx)
 
 ### Tableau
 
-- The zone-level data and calculated values were rebuilt as seven interactive dashboards and a story in Tableau Desktop Public Edition
+- The zone-level data and calculated values were rebuilt as five interactive dashboards and a story in Tableau Desktop Public Edition
 - Ethiopia admin-level-2 boundaries were related to the data on zone name to map each indicator by zone
-- A parameter and calculated field let viewers switch the map between five indicators; health facilities and markets are shown as "not operational/functional" so darker always means worse
+- A parameter and calculated field let viewers switch the map. A dropdown filter switches the map between sourced indicators; a calculated field flips the facility indicator so darker always means more severe. 
 - Files and details: [`statistics/tableau/`](statistics/tableau/README.md)
 
 ---
 
 ## QGIS Map Visualizations
 
-### Food Insecurity Severity Across Tigray Zones
+### Share of Population in IPC Phase 3 or Worse (May-June 2021)
 
 ![Food Insecurity](maps/exported_maps/Tigray_Food_Insecurity.png)
 
-_This map highlights the relative food insecurity severity across administrative zones in Tigray, highlighting geographical variation in food access challenges during the crisis period._
+_This map highlights the IPC Phase severity across administrative zones in Tigray, highlighting geographical variation in food access challenges during the crisis period, Western Tigray and Mekelle were not analyzed._
 
 ---
 
@@ -161,7 +170,7 @@ _This map displays the distribution of internally displaced persons (IDPs) aggre
 
 ---
 
-### Operational Health Facilities Across Tigray Zones
+### Hospitals and Health Centres Fully or Partially Functional (June 2021)
 
 ![Operational Health Facilities](maps/exported_maps/Tigray_Health_Facilities_Operational.png)
 
@@ -170,6 +179,12 @@ _This map illustrates differences in the reported operational health facilities 
 ---
 
 ## Statistical Analysis
+
+[`statistics/charts/`](Food_Insecurity_IPC_by_Zone.png)
+
+--
+
+[`statistics/charts/`](Health_Facility_Status_by_Zone.png)
 
 Key results from the zone-level statistical analysis. The full write-up, with all charts, calculations and supporting reporting, is in [`statistics/analysis.md`](statistics/analysis.md).\
 
