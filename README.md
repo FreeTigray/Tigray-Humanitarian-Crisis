@@ -6,7 +6,7 @@
 
 ## Project Overview
 
-The repository presents a geographical analysis of humanitarian challenges in the region of Tigray where geospatial mapping of data as well as preparation and exploratory analysis is applied. The main goal of the project is to study spatial distribution of food insecurity, internally displaced people, obstacles of access to health services and functionality of health services. At the same time, it takes into account data shortages regarding the humanitarian crisis.
+The repository presents a geographical analysis of humanitarian challenges in the region of Tigray where geospatial mapping of data as well as preparation and exploratory analysis is applied. The main goal of the project is to study spatial distribution of food insecurity, internally displaced people, obstacles of access to health services and functionality of health services. At the same time, it takes into account insufficient data regarding the humanitarian crisis.
 
 The goal is addressed by multiple geographical layers for comparative analysis both in visual terms and as to spatial dynamics to determine spatial overlap and contrast.
 
