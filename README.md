@@ -16,10 +16,6 @@ It must be mentioned that the project did not attempt to depict all possible loc
 
 ## Key Findings
 
-- **Western and Northwestern Tigray are the most severely impacted zones** compared to others (scores of 77.2 and 71.2, respectively) in contrast to Southern Tigray, which has the least (45.0).
-
-- **Health system collapse tracks medical need (r = -0.98).** Zones with reduced working health facilities are seen to show a higher need for medical support.
-
 - **Displacement is concentrated in two zones.** Northwestern and Central Tigray host about two-thirds of the region's 760,406 displaced people (IOM data from 2024, reported by [OCHA, April 2025](https://reliefweb.int/report/ethiopia/unsafe-and-overcrowded-shelter-crisis-facing-displaced-families-tigray-april-2025)). Many were expelled from Western Tigray, as documented by Human Rights Watch and Amnesty International.
 
 _Based on six zones; these are descriptive patterns, not causal claims. See the [full statistical analysis](statistics/analysis.md)._
