@@ -180,7 +180,7 @@ _This map illustrates differences in the reported operational health facilities 
 
 ## Statistical Analysis
 
-[`statistics/charts/Food_Insecurity_IPC_by_Zone.png`](Food_Insecurity_IPC_by_Zone.png)
+[`statistics/charts/Tigray_Zone_Indicator.png`](Tigray_Zone_Indicator.png)
 
 --
 
