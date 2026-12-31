@@ -4,9 +4,9 @@
 
 - [Overview](#overview)
 - [How to Use This Library](#how-to-use-this-library)
-- [Part 1: Browse by Source](#part-1-browse-by-source) (252 sources)
-  - [Human Rights & Humanitarian Organizations](#human-rights--humanitarian-organizations) (77)
-  - [Research, Data & Mapping](#research-data--mapping) (47)
+- [Part 1: Browse by Source](#part-1-browse-by-source) (256 sources)
+  - [Human Rights & Humanitarian Organizations](#human-rights--humanitarian-organizations) (78)
+  - [Research, Data & Mapping](#research-data--mapping) (50)
   - [International News & Media](#international-news--media) (127)
   - [Podcasts & Multimedia](#podcasts--multimedia) (1)
 - [Part 2: Browse by Event](#part-2-browse-by-event)
@@ -16,7 +16,7 @@
   - [Sexual & Reproductive Violence](#sexual--reproductive-violence) (10)
   - [Ethnic Cleansing & Western Tigray](#ethnic-cleansing--western-tigray) (10)
   - [Detentions, Disappearances & Persecution](#detentions-disappearances--persecution) (6)
-  - [Hunger, Famine, Health & Humanitarian Access](#hunger-famine-health--humanitarian-access) (30)
+  - [Hunger, Famine, Health & Humanitarian Access](#hunger-famine-health--humanitarian-access) (34)
   - [Displacement & Refugees](#displacement--refugees) (18)
   - [Attacks on Aid Workers](#attacks-on-aid-workers) (3)
   - [Looting & Destruction](#looting--destruction) (2)
@@ -247,6 +247,10 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 ---
 
 ## **World Food Programme (WFP)**
+
+- ### [World Food Programme – _Emergency Food Security Assessment: Tigray Region, Ethiopia_ (2022)](https://www.wfp.org/publications/tigray-emergency-food-security-assessment)
+
+---
 
 - ### [World Food Programme – _WFP Delivers Food to Another 1 Million People in Tigray, but Is Only Reaching Half of Those It Should Be_](https://www.wfp.org/countries/ethiopia)
 
@@ -526,6 +530,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **BMJ Global Health**
 
+- ### [BMJ Global Health – _Geographical distribution of the health crisis of war in the Tigray region of Ethiopia_ (2022)](https://doi.org/10.1136/bmjgh-2022-008475)
+
+---
+
 - ### [BMJ Global Health – _War-related sexual and gender-based violence in Tigray, Northern Ethiopia: a community-based study_ (2023)](https://doi.org/10.1136/bmjgh-2022-010270)
 
 ---
@@ -565,6 +573,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [Ghent University – _Ethiopia Tigray War: database of incidents and civilian victims_](https://www.ethiopiatigraywar.com)
+
+---
+
+## **Integrated Food Security Phase Classification (IPC)**
+
+- ### [IPC – _Ethiopia: Acute Food Insecurity Analysis, May–September 2021 (Tigray and neighbouring zones of Afar and Amhara)_ (2021)](https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Ethiopia_Acute_Food_Insecurity_2021MaySept_national.pdf)
 
 ---
 
@@ -609,6 +623,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Peace Agreements Database (PA-X)**
 
 - ### [PA-X – _Agreement for Lasting Peace through a Permanent Cessation of Hostilities between the Government of the Federal Democratic Republic of Ethiopia and the Tigray People’s Liberation Front (TPLF)_ (2022)](https://www.peaceagreements.org/view/2443/)
+
+---
+
+## **PLOS Global Public Health**
+
+- ### [PLOS Global Public Health – _Access to health services, food, and water during an active conflict: Evidence from Ethiopia (Abay et al.)_ (2022)](https://doi.org/10.1371/journal.pgph.0001015)
 
 ---
 
@@ -1760,6 +1780,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **BMJ Global Health**
+
+- ### [BMJ Global Health – _Geographical distribution of the health crisis of war in the Tigray region of Ethiopia_ (2022)](https://doi.org/10.1136/bmjgh-2022-008475)
+
+---
+
 ## **Conflict and Health**
 
 - ### [Conflict and Health – _Under-five mortality during the war in Tigray: A community-based study_ (2024)](https://doi.org/10.1186/s13031-024-00614-4)
@@ -1785,6 +1811,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [Humanitarian Outcomes – _HUMANITARIAN ACCESS SCORE REPORT Ethiopia: Tigray_](https://humanitarianoutcomes.org/projects/core/ethiopia-tigray)
+
+---
+
+## **Integrated Food Security Phase Classification (IPC)**
+
+- ### [IPC – _Ethiopia: Acute Food Insecurity Analysis, May–September 2021 (Tigray and neighbouring zones of Afar and Amhara)_ (2021)](https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Ethiopia_Acute_Food_Insecurity_2021MaySept_national.pdf)
 
 ---
 
@@ -1821,6 +1853,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Omna Tigray**
 
 - ### [Omna Tigray – _OMNA TIGRAY – MARCH 2026 QUARTERLY SITUATION REPORT_ (2026)](https://omnatigray.org/?p=16212)
+
+---
+
+## **PLOS Global Public Health**
+
+- ### [PLOS Global Public Health – _Access to health services, food, and water during an active conflict: Evidence from Ethiopia (Abay et al.)_ (2022)](https://doi.org/10.1371/journal.pgph.0001015)
 
 ---
 
@@ -1877,6 +1915,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 ## **World Food Programme (WFP)**
+
+- ### [World Food Programme – _Emergency Food Security Assessment: Tigray Region, Ethiopia_ (2022)](https://www.wfp.org/publications/tigray-emergency-food-security-assessment)
+
+---
 
 - ### [World Food Programme – _WFP Delivers Food to Another 1 Million People in Tigray, but Is Only Reaching Half of Those It Should Be_](https://www.wfp.org/countries/ethiopia)
 
