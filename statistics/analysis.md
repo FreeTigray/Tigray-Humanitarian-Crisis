@@ -63,4 +63,4 @@ _It encompasses **266** hospitals and health centres Health posts are excluded i
 - **Correction (December 2026):** the earlier zone indicators (food need, medical need, access, health facilities, markets) couldn't be traced to a published source and used zone names that did not match the official boundaries used in this project (it included a 'Southwest' zone and omitted Mekelle). They were removed, along with the severity index and correlations built on them.
 - **Reporting is context, not data:** the articles cited above come from the Reference Library and are used as documented evidence of causes and effects. The workbook's figures come from the IPC analysis and BMJ Global Health study listed above. As well as other humanitarian sources behind the QGIS maps.
 - **Small sample:** with only 5 to seven zones, these results describe patterns in this data.
--  See the project's [assessment analysis](../reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md) for wider data limitations.
+- See the project's [assessment analysis](../reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md) for wider data limitations.
