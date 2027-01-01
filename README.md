@@ -182,11 +182,7 @@ _This map illustrates differences in the reported operational health facilities 
 
 ![Tableau Zone Indicator](statistics/tableau/Tableau_Zone_Indicator.png)
 
---
-
-[`statistics/charts/`](Health_Facility_Status_by_Zone.png)
-
-Key results from the zone-level statistical analysis. The full write-up, with all charts, calculations and supporting reporting, is in [`statistics/analysis.md`](statistics/analysis.md).\
+_Key results from the zone-level statistical analysis. The full write-up, with all charts, calculations and supporting reporting, is in [`statistics/analysis.md`](statistics/analysis.md)._
 
 ---
 
