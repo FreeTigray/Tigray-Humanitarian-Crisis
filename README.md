@@ -204,7 +204,7 @@ _Ghent University recorded estimates of **311,000–808,000** civilian deaths in
 
 ## Why This Analysis Matters
 
-This project shows us how to apply geographical analysis to examine the state of humanitarian crisis in data deficient and conflict situations. Using Python, GIS visualizations, and Excel for data preparation and statistical analysis, it provides insights about the geography of the situation with a caveat about potential misinterpretation of limited or unclear data in order to raise consciousness about the plight of the people in the region.
+This project shows us how to apply geographical analysis to examine the state of humanitarian crisis in data deficient and conflict situations. Using Python, GIS visualizations, and Excel for data preparation and statistical analysis, it provides insights about the geography of the situation with a caveat about potential misinterpretation of limited or unclear data in order to raise awareness to the plight of the civilians in the region.
 
 ---
 
@@ -212,8 +212,8 @@ This project shows us how to apply geographical analysis to examine the state of
 
 - Subnational humanitarian data was not available before 2020
 - The constraints in reporting during periods of conflict affect the accuracy of the data captured
-- The maps capture relative trends, not exact figures or measurements
-- The statistical analyses include data for six zones, so the correlations described are trends identified from patterns in this data, not relationships based upon testing or causation
+- The maps capture values from different sources and dates; zones which are blank are not covered due to access or communication issues.
+- The statistical analyses include data for 5 zones, no  correlations are calculated
 - For flow and clarity of communication and to prevent inaccurate representation of the crisis, some crisis-related aspects are explained using a contextual approach instead of a geospatial approach
 
 ---
@@ -259,27 +259,27 @@ reports/
 maps/
 └── exported_maps/
     ├── Tigray_Food_Insecurity.png
-    ├── Tigray_Functional_Markets.png
     ├── Tigray_Health_Facilities_Operational.png
     ├── Tigray_IDP_Distribution.png
-    └── Tigray_Medical_Needs.png
 statistics/
 ├── analysis.md
-├── Tigray_Zone_Statistics.xlsx
+├── Tigray_Zone_Indicators_Sourced.xlsx
 ├── charts/
 │   ├── README.md
-│   ├── Composite_Severity_Index_by_Zone.png
-│   ├── Correlation_Between_Humanitarian_Indicators.png
-│   └── Fewer_Working_Health_Facilities_Higher_Medical_Need.png
+│   ├── Food_Insecurity_IPC_by_Zone.png
+|   ├── Health_Facility_Status_by_Zone.png
 └── tableau/
     ├── README.md
     ├── Tigray Tableau Dashboards.twbx
     ├── Tigray_Tableau_Data.xlsx
     ├── Tableau_Displacement.png
-    ├── Tableau_Food_Markets.png
-    ├── Tableau_Health_ Access_Constraints.png
+    ├── Food_Insecurity_IPC_by_Zone.png
+    ├── Tigray_Health_Facilities_Operational.png
     ├── Tableau_Interactive_Map.png
-    └── Tableau_Overview.png
+    ├── Tableau_Mortality.png
+    ├── Tableau_Sexual_Violence.png
+    ├── Tableau_Zone_Indicators_by_Zone.png
+    ├── Tigray_Zone_Indicators_Sourced.xlsx
 scripts/
 ├── sync_references.py
 └── tigray_analysis.py
@@ -338,7 +338,7 @@ python scripts/sync_references.py
 
 ## AI Disclosure
 
-AI tools assisted with writing refinement and initial drafts of some documentation (later rewritten by the analyst), repository and Reference Library organization, Python code structure, the calculations layout in the Excel spreadsheet,preparation of the data files used in Tableau, including filtering the UCDP event data to Tigray, and checking for errors in links and calculations. All other work was done by the analyst, including source selection and data compilation, the Excel calculations and charts, QGIS mapping and spatial analysis, the Tableau dashboards, the written humanitarian assessment, and all interpretation and conclusions. Zone-level figures are drawn from the cited humanitarian sources, and the 0–100 indices were developed by the analyst from these figures.
+AI tools assisted with writing refinement and initial drafts of some documentation (later rewritten by the analyst), repository and Reference Library organization, Python code structure, the calculations layout in the Excel spreadsheet,preparation of the data files used in Tableau, including filtering the UCDP event data to Tigray, and checking for errors in links and calculations. All other work was done by the analyst, including source selection and data compilation, the Excel calculations and charts, QGIS mapping and spatial analysis, the Tableau dashboards, the written humanitarian assessment, and all interpretation and conclusions. Identified untraceable data and rebuilt zone indicators from cited sources, with AI assistance locating and checking sources. Analyst carried out IPC cluster calculations in excel.
 
 ---
 
