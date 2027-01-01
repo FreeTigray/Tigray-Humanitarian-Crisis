@@ -4,7 +4,7 @@ _This page covers Sections I–II. The complete assessment (Sections I–VIII) i
 
 ## Project Focus and Purpose
 
-Through a geographical and contextual analysis of internally displaced people (IDPs), food insecurity, medical needs, health facility functionality, market functionality, and regional access constraints, this project examines the ongoing humanitarian crisis in Tigray. Using sub-regional mapping in conjunction with post-conflict reports, the analysis aims to convey how these indicators interact geographically and how they reflect broader patterns of civilian harm, livelihood collapse, and systemic destabilization within Tigray.
+Through a geographical and contextual analysis of internally displaced people (IDPs), food insecurity, health facility functionality, market functionality, and regional access constraints, (zone-level indicators for medical need, markets and access were later withdrawn; see the correction note) this project examines the ongoing humanitarian crisis in Tigray. Using sub-regional mapping in conjunction with post-conflict reports, the analysis aims to convey how these indicators interact geographically and how they reflect broader patterns of civilian harm, livelihood collapse, and systemic destabilization within Tigray.
 
 The objective of the analysis was not only to visualize humanitarian need but also to interpret how displacement, collapse of basic services, and agricultural destruction operate together as mutually reinforcing mechanisms. The maps were designed to show where stress is concentrated, while the written analysis explains why these patterns exist and how they affect the civilian population over time.
 
@@ -12,15 +12,15 @@ The objective of the analysis was not only to visualize humanitarian need but al
 
 ## Methodology and Analytical Approach
 
-Geographical analysis was conducted in QGIS using zone-level administrative boundaries. Prior to mapping, datasets were processed in Python using pandas to rank regions according to severity across food and medical needs and access constraints, structure region-level indicators, check for missing values, and create derived metrics (such as displacement rate per population).
+Geographical analysis was conducted in QGIS using zone-level administrative boundaries. Prior to mapping, zone indicators were compiled in Excel from IPC (2021), BMJ Global Health (2022) and IOM DTM (2024) and joined to zone boundaries in QGIS by admin code.
 
-Python has also been utilized to create summary tables and bar-chart visualizations in order to verify patterns prior to geographical joins. The cleaned and organized results were combined in QGIS using standardized region and zone IDs. Relative intensity was visualized using graduated symbology rather than a single value.
+Python has also been utilized to create summary tables and bar-chart visualizations in order to verify patterns prior to geographical joins. The cleaned and organized results were combined in QGIS using standardized region and admin codes. Relative intensity was visualized using graduated symbology rather than a single value.
 
 ---
 
 ### AI Statement
 
-AI tools were utilized for language refinement, structural guidance, writing feedback, guidance on Python code structure and debugging, and guidance on navigating QGIS. Source selection, compilation of zone-level values, all QGIS mapping and spatial analysis, interpretation, and conclusions were conducted independently by the analyst.
+AI tools were utilized for language refinement, structural guidance, writing feedback, guidance on Python code structure and debugging, assisted with the rebuild and guidance on navigating QGIS. Source selection, compilation of zone-level values, all QGIS mapping and spatial analysis, interpretation, and conclusions were conducted independently by the analyst.
 
 ---
 
@@ -104,7 +104,7 @@ The analytical approach and framing for this project were developed by the analy
 
 ### Systematic Destabilization (Synthesis)
 
-The synthesis displayed in this project is the analyst's interpretation understood by the geographical overlap of multiple humanitarian datasets, and corroborated reports. Patterns and trends were identified by examining the connection between displacement, agricultural collapse, market disruption, and health system failure using identified HDX datasets alongside GEOGLAM Crop Monitor reporting, UNOCHA Humanitarian Needs Overview, UNICEF and Tigray Health Bureau assessments, and human rights documentation from Human Rights Watch as well as Amnesty International.
+The synthesis displayed in this project is the analyst's interpretation understood by the geographical overlap of multiple humanitarian datasets, and corroborated reports. Patterns and trends were identified by examining the connection between displacement, agricultural collapse, market disruption, and health system failure using identified IPC (2021), IOM and BMJ Global Health (2022) datasets alongside UNOCHA Humanitarian Needs Overview, UNICEF and Tigray Health Bureau assessments, and human rights documentation from Human Rights Watch as well as Amnesty International.
 
 ---
 
