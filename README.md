@@ -16,6 +16,14 @@ It must be mentioned that the project did not attempt to depict all possible loc
 
 ## Key Findings
 
+- Earlier zone indicators couldn't be traced to a published source, and used zone names which didn't match the official boundaries ("Southwest" zone, and no Mekelle)
+
+- Withdrew severity index and correlations, and rebuilt the indicators from IPC (2021) and BMJ Global Health (2022), with IOM and UCDP used for displacement and deaths.
+
+- Medical need, access constraints, and markets were dropped because no zone-level source could be located. Western Tigray cant't be ranked due to the constraints caused by the telecommunications/information blackout imposed by the federal government.
+
+- Displacement, mortality, sexual violence, the timeline and reference library were not affected by this rebuild.
+
 - Only **36 of the 255** hosptials and health centres **(13.5%)** in Tigray were fully functional in June 2021.
 
 - Western Tigray, **22 of 25** facilities had no communications, so their status was unknown.
