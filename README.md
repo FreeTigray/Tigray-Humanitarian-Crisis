@@ -213,7 +213,7 @@ This project shows us how to apply geographical analysis to examine the state of
 - Subnational humanitarian data was not available before 2020
 - The constraints in reporting during periods of conflict affect the accuracy of the data captured
 - The maps capture values from different sources and dates; zones which are blank are not covered due to access or communication issues.
-- The statistical analyses include data for 5 zones, no  correlations are calculated
+- The statistical analyses include data for 5 zones, no correlations are calculated
 - For flow and clarity of communication and to prevent inaccurate representation of the crisis, some crisis-related aspects are explained using a contextual approach instead of a geospatial approach
 
 ---
