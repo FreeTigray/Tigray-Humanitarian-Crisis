@@ -16,6 +16,23 @@ It must be mentioned that the project did not attempt to depict all possible loc
 
 ## Key Findings
 
+- Only **36 of the 266** hospitals and health centres **(13.5%)** in Tigray were fully functional in June 2021.
+
+- Western Tigray, **22 of 25** facilities had no communications, so their status was unknown.
+
+- 4.06 million people **(70.4%)** of the population were analyzed and were in **IPC Phase 3 or worse** in May-June 2021;
+
+  North Western had the highest share **(83.4%)** and Central the most people **(1.33 million)**.
+
+- **Displacement is concentrated in two zones.** Northwestern and Central Tigray host about two-thirds of the region's 760,406 displaced people (IOM data from 2024, reported by [OCHA, April 2025](https://reliefweb.int/report/ethiopia/unsafe-and-overcrowded-shelter-crisis-facing-displaced-families-tigray-april-2025)). Many were expelled from Western Tigray, as documented by Human Rights Watch and Amnesty International.
+
+_Indicators come from different sources and dates; no composite index or correlations were calculated.
+See the [full statistical analysis](statistics/analysis.md)._
+
+---
+
+## Data Corrections (December 2026)
+
 - Earlier zone indicators couldn't be traced to a published source, and used zone names which didn't match the official boundaries ("Southwest" zone, and no Mekelle)
 
 - Withdrew severity index and correlations, and rebuilt the indicators from IPC (2021) and BMJ Global Health (2022), with IOM and UCDP used for displacement and deaths.
@@ -23,15 +40,6 @@ It must be mentioned that the project did not attempt to depict all possible loc
 - Medical need, access constraints, and markets were dropped because no zone-level source could be located. Western Tigray cant't be ranked due to the constraints caused by the telecommunications/information blackout imposed by the federal government.
 
 - Displacement, mortality, sexual violence, the timeline and reference library were not affected by this rebuild.
-
-- Only **36 of the 255** hosptials and health centres **(13.5%)** in Tigray were fully functional in June 2021.
-
-- Western Tigray, **22 of 25** facilities had no communications, so their status was unknown.
-
-- **Displacement is concentrated in two zones.** Northwestern and Central Tigray host about two-thirds of the region's 760,406 displaced people (IOM data from 2024, reported by [OCHA, April 2025](https://reliefweb.int/report/ethiopia/unsafe-and-overcrowded-shelter-crisis-facing-displaced-families-tigray-april-2025)). Many were expelled from Western Tigray, as documented by Human Rights Watch and Amnesty International.
-
-_Indicators come from different sources and dates; no composite index or correlations were calculated.
-See the [full statistical analysis](statistics/analysis.md)._
 
 ---
 
@@ -100,7 +108,7 @@ This is a zone-level statistical analysis that was developed in Excel using the 
 - ### [Statistics and Graph Analysis](./statistics/analysis.md)
 
 - ### [Tableau Dashboards and Story](./statistics/tableau/README.md)
-  five interactive dashboards plus a sources page (Mortality, Sexual Violence, Zone Indicators, Displacement, Interactive Map) and a guided story built from the same zone-level data, including a zone map with a dropdown to switch between indicators.
+  Five interactive dashboards plus a sources page (Mortality, Sexual Violence, Zone Indicators, Displacement, Interactive Map) and a guided story built from the same zone-level data, including a zone map with a dropdown to switch between indicators.
   ***
 
 ---
@@ -134,9 +142,7 @@ These events underline the profound humanitarian implications resulting from lim
 
 Python was used for data cleaning, preprocessing, and exploratory analysis, which included:
 
-- Standardizing administrative names across datasets
-- Filtering and structuring indicators for geographic compatibility
--
+- Totalling IOM DTM site records by zone; checking the share of displaced people in sites where the largest group came from Western Tigray; a bar chart to check patterns before mapping.
 
 ### QGIS
 
@@ -149,13 +155,13 @@ Python was used for data cleaning, preprocessing, and exploratory analysis, whic
 
 - The same data at the zone level was entered into an Excel spreadsheet using live formulae, making it possible to trace back each result to the data upon which it was based.
 - Use of the Analysis ToolPak to calculate descriptive statistics (mean = `AVERAGE`). Population weighted averages (`SUMPRODUCT`) and `SUMIF` (the people counts).
-- This spreadsheet is located here: [`Tigray_Zone_Statistics.xlsx`](statistics/Tigray_Zone_Indicators_Sourced.xlsx)
+- This spreadsheet is located here: [`Tigray_Zone_Indicators_Sourced.xlsx`](statistics/Tigray_Zone_Indicators_Sourced.xlsx)
 
 ### Tableau
 
 - The zone-level data and calculated values were rebuilt as five interactive dashboards and a story in Tableau Desktop Public Edition
 - Ethiopia admin-level-2 boundaries were related to the data on zone name to map each indicator by zone
-- A parameter and calculated field let viewers switch the map. A dropdown filter switches the map between sourced indicators; a calculated field flips the facility indicator so darker always means more severe.
+- A dropdown filter switches the map between sourced indicators; a calculated field flips the facility indicator so darker always means more severe.
 - Files and details: [`statistics/tableau/`](statistics/tableau/README.md)
 
 ---
@@ -180,9 +186,9 @@ _This map displays the distribution of internally displaced persons (IDPs) aggre
 
 ### Hospitals and Health Centres Fully or Partially Functional (June 2021)
 
-![Operational Health Facilities](maps/exported_maps/Tigray_Health_Facilities_Operational.png)
+![Health Status of Health Facilities](maps/exported_maps/Tigray_Health_Facilities_Operational.png)
 
-_This map illustrates differences in the reported operational health facilities across Tigray zones, indicating geographical variation in health system functionality._
+_This map illustrates share of hospitals and health centres fully or partly functional in June 2021 (BMJ Global Health, 2022). In Western Tigray, 22 of 25 facilities had no communication, so their status was unknown._
 
 ---
 
@@ -221,7 +227,7 @@ This project shows us how to apply geographical analysis to examine the state of
 - Subnational humanitarian data was not available before 2020
 - The constraints in reporting during periods of conflict affect the accuracy of the data captured
 - The maps capture values from different sources and dates; zones which are blank are not covered due to access or communication issues.
-- The statistical analyses include data for 5 zones, no correlations are calculated
+- The statistical analyses include data for five to seven zones, no correlations are calculated
 - For flow and clarity of communication and to prevent inaccurate representation of the crisis, some crisis-related aspects are explained using a contextual approach instead of a geospatial approach
 
 ---
@@ -243,10 +249,13 @@ This project shows us how to apply geographical analysis to examine the state of
 README.md
 LICENSE
 requirements.txt
+.gitignore
 .github/workflows/
 ├── link-checker.yml
 ├── prettier.yml
 └── sync-references.yml
+Data/
+└── Data Sources.md
 references/
 ├── Reference-Library.md
 ├── reference-sync-report.json
@@ -255,7 +264,9 @@ timeline/
 └── Tigray Conflict Timeline.md
 mortalities/
 ├── Tigray-Mortality-Estimated.md
-└── Tigray_Mortality_Data.xlsx
+├── Tigray_Mortality_Data.xlsx
+├── UCDP_Tigray_Events_2020_2025.csv
+└── UCDP_Tigray_Zone_Deaths_War_Period.csv
 Sexual-Violence/
 ├── sexual-violence.readme.md
 └── Tigray_Sexual_Violence_Data.xlsx
@@ -268,26 +279,23 @@ maps/
 └── exported_maps/
     ├── Tigray_Food_Insecurity.png
     ├── Tigray_Health_Facilities_Operational.png
-    ├── Tigray_IDP_Distribution.png
+    └── Tigray_IDP_Distribution.png
 statistics/
 ├── analysis.md
 ├── Tigray_Zone_Indicators_Sourced.xlsx
 ├── charts/
 │   ├── README.md
 │   ├── Food_Insecurity_IPC_by_Zone.png
-|   ├── Health_Facility_Status_by_Zone.png
+│   └── Health_Facility_Status_by_Zone.png
 └── tableau/
     ├── README.md
     ├── Tigray Tableau Dashboards.twbx
     ├── Tigray_Tableau_Data.xlsx
     ├── Tableau_Displacement.png
-    ├── Food_Insecurity_IPC_by_Zone.png
-    ├── Tigray_Health_Facilities_Operational.png
     ├── Tableau_Interactive_Map.png
     ├── Tableau_Mortality.png
     ├── Tableau_Sexual_Violence.png
-    ├── Tableau_Zone_Indicators_by_Zone.png
-    ├── Tigray_Zone_Indicators_Sourced.xlsx
+    └── Tableau_Zone_Indicator.png
 scripts/
 ├── sync_references.py
 └── tigray_analysis.py
@@ -338,7 +346,7 @@ python scripts/sync_references.py
 
 - Python (pandas, matplotlib)
 - QGIS
-- Microsoft Excel (descriptive statistics, correlation analysis, and charts)
+- Microsoft Excel (descriptive statistics, population-weighted averages, and charts)
 - Tableau Desktop Public Edition (interactive dashboards, story and zone map)
 - GitHub for version control and public documentation
 
