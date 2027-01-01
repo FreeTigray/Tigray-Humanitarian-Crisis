@@ -190,7 +190,7 @@ _Key results from the zone-level statistical analysis. The full write-up, with a
 
 #### Mortality: Reported and Estimated Deaths
 
-![Tableau Mortality dashboard](tableau/Tableau_Mortality.png)
+![Tableau Mortality dashboard](statistics/tableau/Tableau_Mortality.png)
 
 _Ghent University recorded estimates of **311,000–808,000** civilian deaths in Tigray between November 2020 and December 2022. UCDP records 39,019 deaths in events located in Tigray, a minimum count of reported deaths. These figures measure different things and should not be added together. See [Tigray Mortality Estimates](mortalities/Tigray-Mortality-Estimated.md) for sources and limits._
 
