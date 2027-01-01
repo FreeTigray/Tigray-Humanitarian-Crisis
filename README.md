@@ -180,7 +180,7 @@ _This map illustrates differences in the reported operational health facilities 
 
 ## Statistical Analysis
 
-[Tableau Zone Indicator](statistics/tableau/Tableau_Zone_Indicator.png)
+![Tableau Zone Indicator](statistics/tableau/Tableau_Zone_Indicator.png)
 
 --
 
